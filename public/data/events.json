@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T12:06:45.084Z",
+  "fetchedAt": "2026-12-17T16:06:34.639Z",
   "upcoming": [
     {
       "id": "3547037237035420700",
@@ -33,6 +33,16 @@
       "description": "TIME CHANGE roll out at 8:00am Monthly Women’s Ride We meet the last Sunday of the month unless it’s a holiday. The ride starts from the intersection of Mountain and the Rillito Path (north side by the javelina statue that was vandalized)- not actually Via Entrada. Location is pinned on the map. 4O-ish mile ride; has multiple join-on locations and is safe if someone has a flat or mechanical issue and is not out in the middle of nowhere. Intermediate and Advanced road cycling Please tell your friends and I hope to see you on Sunday. BICYCLE RIDING IS AN INHERENTLY DANGEROUS SPECIFICALLY DISCLAIM RESPONSIBILITY FOR ANY ACCIDENT OR INJURY THAT OCCURS ON OUR RIDE. EVERY PERSON IS RESPONSIBLE FOR THEIR OWN SAFETY AND THE SAFETY OF OTHERS AROUND THEM. * this is a women’s only ride.. *",
       "stravaUrl": "https://www.strava.com/clubs/1306157/group_events/1798339",
       "isWomenOnly": true
+    },
+    {
+      "id": "3568649513198936000",
+      "clubName": "Ladies on Lemmon",
+      "title": "Store open see link below",
+      "startsAt": "2026-12-31T07:00:00.000Z",
+      "timezone": "America/Phoenix",
+      "description": "https://mumuapparel.com/collections/ladies-on-lemmon Click on link for store and ordering.",
+      "stravaUrl": "https://www.strava.com/clubs/1489581/group_events/3568649513198936000",
+      "isWomenOnly": false
     }
   ]
 }
