@@ -1,6 +1,17 @@
 {
-  "fetchedAt": "2026-12-18T16:06:01.849Z",
-  "upcoming": [],
+  "fetchedAt": "2026-12-19T00:13:18.885Z",
+  "upcoming": [
+    {
+      "id": "3569139245235298300",
+      "clubName": "Women’s Shootout",
+      "title": "Annex or University • B Group • WSO 12/19/2026",
+      "startsAt": "2026-12-19T14:40:00.000Z",
+      "timezone": "America/Phoenix",
+      "description": "We have a 16-17mph B group this week. You can join either from the Annex with Lauren or University and Euclid with Sarah L. Sarah L will be rolling out with the Old Old Man (C group) of the co-ed Shootout. RSVP and let us know to look for you!",
+      "stravaUrl": "https://www.strava.com/clubs/1245841/group_events/3569139245235298300",
+      "isWomenOnly": true
+    }
+  ],
   "additionalShootout": [],
   "sisterClubEvents": [
     {
