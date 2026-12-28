@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T16:06:18.988Z",
+  "fetchedAt": "2026-12-28T20:04:58.630Z",
   "upcoming": [],
   "additionalShootout": [],
   "sisterClubEvents": [
@@ -11,6 +11,16 @@
       "timezone": "America/Phoenix",
       "description": "https://mumuapparel.com/collections/ladies-on-lemmon Click on link for store and ordering.",
       "stravaUrl": "https://www.strava.com/clubs/1489581/group_events/3568649513198936000",
+      "isWomenOnly": false
+    },
+    {
+      "id": "3417572658232492000",
+      "clubName": "Ladies on Lemmon",
+      "title": "Mount Lemmon",
+      "startsAt": "2027-01-04T16:00:00.000Z",
+      "timezone": "America/Phoenix",
+      "description": "Meet in Madera Village near the Dental Office. Will ride together to the base of Mount Lemmon (MP0) and then we will ride at our own pace for as little or as far as you want to go up Lemmon. All ladies are welcome! Hope to see you there!",
+      "stravaUrl": "https://www.strava.com/clubs/1489581/group_events/3417572658232492000",
       "isWomenOnly": false
     },
     {
