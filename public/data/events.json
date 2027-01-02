@@ -1,17 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T20:05:37.922Z",
-  "upcoming": [
-    {
-      "id": "3572837819237925400",
-      "clubName": "Women’s Shootout",
-      "title": "From the Annex • A & B Groups  • WSO 1/2 7:40am",
-      "startsAt": "2027-01-02T14:40:00.000Z",
-      "timezone": "America/Phoenix",
-      "description": "B Group Pace: 16-17mph average, A Group Pace 18-19mph average. Please arrive by 7:35 and be ready to roll at 7:40am! Through the end of March 2027, the Women's Shootout will have a B group every Saturday. We are prioritizing welcoming new riders! We will make an effort to regroup, but please note that this is NOT a no drop ride. We will meet at University and Euclid on the Second Saturday of the month and ride with the C group (\"Old Old Man\") of the main shootout. Our next Second Saturday ride is January 9, 2027.",
-      "stravaUrl": "https://www.strava.com/clubs/1245841/group_events/3572837819237925400",
-      "isWomenOnly": true
-    }
-  ],
+  "fetchedAt": "2027-01-02T00:12:59.858Z",
+  "upcoming": [],
   "additionalShootout": [],
   "sisterClubEvents": [
     {
